@@ -1,8 +1,14 @@
+<div align="center">
+
 # Tetris
 
 A fullscreen Tetris built from scratch in Python with Pygame, with a ghost piece, hard drop, music and sound effects.
 
-<p align="center"><img src="docs/screenshot.png" width="320" alt="A Tetris game in progress, with an outlined ghost piece showing where the falling block will land"></p>
+[![Play the browser version](https://img.shields.io/badge/Play%20the%20browser%20version-a84b00?style=for-the-badge)](https://anasarfeen123.github.io/arcade/)
+
+<img src="docs/screenshot.png" width="320" alt="A Tetris game in progress, with an outlined ghost piece showing where the falling block will land">
+
+</div>
 
 ## Run it
 
